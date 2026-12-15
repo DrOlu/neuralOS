@@ -16,16 +16,17 @@ define how a host stores data or executes probe code; it defines what the host
 MUST expose and enforce so that the declaration can be reviewed, validated and
 trusted independently of the implementation.
 
-There are three accepted document shapes:
+There are three document shapes:
 
 | Shape | Definition |
 |---|---|
 | **Instance document** | Object with `probe_format` and a `probes` array |
-| **Bare probe** | One probe object, no `probe_format` wrapper |
 | **Menu** | An array of probe objects |
+| **Bare probe** | One probe object, validated against `$defs/probe` |
 
 A producer MUST emit an instance document when exporting a whole instance. A
-consumer MUST accept all three shapes.
+consumer MUST accept instance documents and menus; it MAY accept a bare probe
+as a convenience, validating it against the probe subschema.
 
 ## 2. Instance document
 
