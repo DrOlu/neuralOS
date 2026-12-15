@@ -36,7 +36,7 @@ as a convenience, validating it against the probe subschema.
   "probe_format": "nsp/1",
   "name": "global-sales",
   "description": "Sales analytics instance",
-  "generator": "neuralosd/3.11.22",
+  "generator": "neuralosd/3.11.23",
   "probe_count": 2,
   "instance_digest": "sha256:…",
   "probes": [ … ]
