@@ -53,7 +53,9 @@ consumer MUST accept all three shapes.
 | `probe_count` | integer | SHOULD equal `len(probes)` | Count |
 | `instance_digest` | digest | SHOULD | Digest over sorted probe digests (§6) |
 
-Unknown fields MUST be rejected unless their name begins with `x-`.
+A validator MUST report unknown fields; the reference validator emits them as
+warnings, and as errors under `--strict`. Fields whose name begins with `x-`
+are extensions and are not unknown.
 
 A consumer MUST reject an unsupported `probe_format`; it MUST NOT silently
 interpret a later version as `nsp/1`.
@@ -83,7 +85,9 @@ interpret a later version as `nsp/1`.
 | `target_burst` | integer ≥ 1 | MAY | Bucket capacity |
 | `digest` | digest | MAY | `sha256:<64 hex>` over §6 |
 
-Unknown fields MUST be rejected unless prefixed `x-`.
+A validator MUST report unknown fields; the reference validator emits them as
+warnings (errors under `--strict`). Fields prefixed `x-` are extensions, not
+unknowns.
 
 `name`, `description` and `triggers` are the routing contract. Two probes in
 one instance MUST NOT share a name. Trigger lists SHOULD stay below 40
