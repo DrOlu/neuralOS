@@ -54,7 +54,7 @@ Confidence is on every response: below your threshold, hand off to a bigger mode
 
 neuralOS is a library, not a daemon — any harness can embed it:
 
-- **neuralOSd instances** (github.com/DrOlu/neuralosd) are the production pattern: a closed menu of probes with a refusal gate, signed envelopes and audit, backed by this engine. neuralOS supplies the model; neuralOSd supplies the *contract* (banks, oracles, trust classes, durable builds).
+- **neuralOSd instances** (github.com/DrOlu/neuralosd) are the production pattern: a closed menu of probes with a refusal gate, signed envelopes and audit, backed by this engine. neuralOS supplies the model; neuralOSd supplies the *contract* (banks, oracles, trust classes, durable builds). The capability contract is the portable **[Probe Format (nsp/1)](probe-format/index.md)** — triggers, argument cages and write governance as an open, validatable JSON document.
 - **Custom agents**: wrap `Needle` in your own loop, or point an OpenAI-compatible harness at a thin shim that maps `run()` to the tool-call protocol.
 
 ## Embedded platforms

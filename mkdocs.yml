@@ -32,6 +32,10 @@ nav:
   - Fine-Tuning: finetuning.md
   - The Model: model.md
   - Agent Loop: agent-loop.md
+  - Probe Format:
+      - Overview: probe-format/index.md
+      - Specification: probe-format/specification.md
+      - JSON Schema: probe-format/schema.md
 
 markdown_extensions:
   - admonition

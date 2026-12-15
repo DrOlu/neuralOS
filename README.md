@@ -85,6 +85,7 @@ Every turn returns one JSON object with `function_calls`, the model's `reasoning
 - [What devices are supported on Needle](https://cactuscompute.com/blog/needle-supported-devices): every platform folder, the CLI runner, the C API, the browser, WASI, air-gapped setup.
 - [The .cact format](https://cactuscompute.com/blog/cact-format): the file the engine maps and reads in place, Cactus Quants at 2.125 bits per weight, and how to parse it yourself.
 - [Porting Needle 3](https://cactuscompute.com/blog/porting-needle): notes for writing your own runtime, the oracle to test against, the tensor order the container promises, the prompt on the wire, the ladder rule, retrieval with `needle_embed`.
+- [The neuralOS Probe Format (nsp/1)](https://drolu.github.io/neuralOS/probe-format/): the open, validatable JSON declaration for a capability — triggers, JSON-Schema argument cages, write governance and digests — and the refusal contract around it.
 
 `llms.txt` in this repo carries the same reference for AI coding assistants.
 
