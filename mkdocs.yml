@@ -36,6 +36,7 @@ nav:
       - Overview: probe-format/index.md
       - Specification: probe-format/specification.md
       - JSON Schema: probe-format/schema.md
+      - Conformance: probe-format/conformance.md
 
 markdown_extensions:
   - admonition
